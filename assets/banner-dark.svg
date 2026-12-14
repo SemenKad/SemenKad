@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Semyon Kadzharov — Developer / Web Designer">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E8EFEA" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-dark" cx="82%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#173D29" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#050706" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="#050706"/>
+  <rect width="1200" height="300" fill="url(#glow-dark)"/>
+  <rect width="1200" height="300" fill="url(#grid-dark)"/>
+
+  <!-- Frame & corner ticks -->
+  <rect x="16" y="16" width="1168" height="268" fill="none" stroke="#E8EFEA" stroke-opacity="0.14" stroke-width="1"/>
+  <path d="M16 34V16h18M1166 16h18v18M16 266v18h18M1166 284h18v-18" fill="none" stroke="#9CFF57" stroke-width="2"/>
+
+  <!-- Top status bar -->
+  <circle cx="54" cy="54" r="4" fill="#9CFF57"/>
+  <text x="68" y="58" fill="#B5C0BA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.6">
+    SYSTEM ONLINE · KRASNODAR, RU · KADJAROVV.RU
+  </text>
+
+  <!-- Main typography -->
+  <text x="50" y="150" fill="#E8EFEA" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="64" font-weight="700" letter-spacing="-2">
+    SEMYON KADZHAROV
+  </text>
+  <text x="52" y="192" fill="#9CFF57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="2">
+    DEVELOPER / WEB DESIGNER
+  </text>
+
+  <!-- Bottom tags -->
+  <text x="52" y="248" fill="#7D8882" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">
+    FULL-STACK · 3D / WEBGL · TELEGRAM MINI APPS · CRM SYSTEMS
+  </text>
+
+  <!-- SK Monogram -->
+  <g transform="translate(965, 62)">
+    <rect width="176" height="176" fill="#070A08" stroke="#173D29" stroke-width="1.5"/>
+    <circle cx="88" cy="88" r="68" fill="none" stroke="#9CFF57" stroke-opacity="0.28" stroke-dasharray="3 6" stroke-width="1.2"/>
+    <path d="M78 52H44v34h34v34H44" fill="none" stroke="#9CFF57" stroke-width="9" stroke-linecap="square"/>
+    <path d="M98 52v68M132 52l-30 34 30 34" fill="none" stroke="#E8EFEA" stroke-width="9" stroke-linecap="square"/>
+  </g>
+</svg>
